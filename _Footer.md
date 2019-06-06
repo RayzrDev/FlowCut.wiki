@@ -1,1 +1,1 @@
-Copyright &copy; 2019 FlowCut. All Rights Reserved.
+<p align="center">Copyright &copy; 2019 FlowCut. All Rights Reserved.</p>
